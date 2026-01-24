@@ -1,0 +1,36 @@
+*{
+    margin:0px 0px;
+    padding:0px 0px
+} 
+
+/* ===== Responsive Base ===== */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+
+/* ===== Global Layout Container ===== */
+.layout-container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 100%;              /* 🔥 CRITICAL */
+}
+
+html, body, #root {
+  width: 100%;
+  max-width: 100%;
+ 
+}
+
+@media (max-width: 480px) {
+  .layout-container {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
